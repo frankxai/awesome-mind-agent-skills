@@ -160,3 +160,5 @@ PRs welcome — add a repo, a skill, or a related ecosystem that genuinely belon
 [CC0 1.0](LICENSE) — curation dedicated to the public domain.
 **Built on SIP.** Part of the [Mind Intelligence Systems](https://github.com/frankxai/mind-intelligence-systems) portfolio, composing the [Starlight Intelligence Protocol](https://github.com/frankxai/Starlight-Intelligence-System).
 Built by [Frank Riemer](https://frankx.ai). For builders, not consumers.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
