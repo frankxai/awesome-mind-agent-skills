@@ -1,5 +1,9 @@
 # Awesome Mind Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank puts a phone away in a drawer before opening an empty notebook with his crew">
+</p>
+
 [![Built on SIP](https://img.shields.io/badge/Built%20on-SIP-c9b6ff.svg)](https://github.com/frankxai/Starlight-Intelligence-System)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
@@ -156,3 +160,5 @@ PRs welcome — add a repo, a skill, or a related ecosystem that genuinely belon
 [CC0 1.0](LICENSE) — curation dedicated to the public domain.
 **Built on SIP.** Part of the [Mind Intelligence Systems](https://github.com/frankxai/mind-intelligence-systems) portfolio, composing the [Starlight Intelligence Protocol](https://github.com/frankxai/Starlight-Intelligence-System).
 Built by [Frank Riemer](https://frankx.ai). For builders, not consumers.
+
+The character artwork in this README is not covered by the repository license. See the [artwork notice](assets/readme/NOTICE.md).
