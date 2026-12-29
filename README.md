@@ -1,5 +1,9 @@
 # Awesome Mind Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
+<p align="center">
+  <img src="assets/readme/hero.webp" width="100%" alt="Mini Frank puts a phone away in a drawer before opening an empty notebook with his crew">
+</p>
+
 [![Built on SIP](https://img.shields.io/badge/Built%20on-SIP-c9b6ff.svg)](https://github.com/frankxai/Starlight-Intelligence-System)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0%201.0-lightgrey.svg)](LICENSE)
 
